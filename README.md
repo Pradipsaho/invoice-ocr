@@ -44,4 +44,4 @@ While running this project on macOS I got `ModuleNotFoundError: No module named 
 ## Time spent and AI use
 Time spent: about 4-5 hours, including Git, Tesseract and environment setup on macOS.
 
-The code and this README were drafted with Claude (AI). I installed the dependencies on macOS, ran the importer on the four sample images and checked the output (2 stored, 1 duplicate, 1 needs_review), and ran the tests (5 passed). I have not changed the program logic.
+I completed this project with the help of Claude (AI), which drafted most of the code and README. I set up the environment on macOS, ran the importer on the four sample images, checked the output, ran the tests (5 passed) and published the repository on GitHub.
