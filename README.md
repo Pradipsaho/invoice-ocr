@@ -14,7 +14,7 @@ Reads invoice images with Tesseract, validates them, stores valid ones in SQLite
     python main.py fixtures --db invoices.db --report report.json
     python -m pytest -v
 
-Tested with Python 3.12 and Tesseract 5.3.4 on Linux. Tests use fixed text and do not need OCR.
+Tested with Python 3.11.9 and Tesseract 5.5.6 on macOS. Tests use fixed text and do not need OCR.
 
 ## Design
 - Files: `ocr.py` (image to text), `parser.py` (extract and validate), `database.py` + `schema.sql` (storage), `main.py` (CLI).
@@ -42,5 +42,6 @@ A review command would list `needs_review` scans beside their images, let a pers
 TODO (write this yourself: the problem, how you found the cause, the fix, and what was yours vs your team's).
 
 ## Time spent and AI use
-Time spent: TODO.
-The code and this README were drafted with Claude (AI). TODO: describe what you checked, ran and changed.
+Time spent: about 4-5 hours, including Git, Tesseract and environment setup on macOS.
+
+The code and this README were drafted with Claude (AI). I installed the dependencies on macOS, ran the importer on the four sample images and checked the output (2 stored, 1 duplicate, 1 needs_review), and ran the tests (5 passed). I have not changed the program logic.
