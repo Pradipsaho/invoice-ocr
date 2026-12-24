@@ -39,7 +39,7 @@ At original size Tesseract read the unclear total `11?0.00` on invoice 103 as `1
 A review command would list `needs_review` scans beside their images, let a person enter the correct values, re-validate them and record who changed what. Retries would apply only to temporary failures such as OCR timeouts or a locked database.
 
 ## A real issue I solved
-TODO (write this yourself: the problem, how you found the cause, the fix, and what was yours vs your team's).
+While running this project on macOS I got `ModuleNotFoundError: No module named 'pytesseract'`. The cause was that the virtual environment was not activated, so `python3` was using a different Python. I activated `.venv` and installed the requirements inside it. I solved it with help from Claude (AI). This was a solo task, so no team was involved.
 
 ## Time spent and AI use
 Time spent: about 4-5 hours, including Git, Tesseract and environment setup on macOS.
